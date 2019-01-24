@@ -4,11 +4,16 @@
 
 Umbau des [Sonoff S26 Zwischenstecker](https://www.itead.cc/sonoff-s26-wifi-smart-plug.html) zum HM-LC-Sw1-Pl-DN-R1_S26
 
+Die Idee war es, den Zwischenstecker nativ in die 868MHz Infrastruktur von HM einzubinden.
+Der S26 bot sich an, weil man den [ESP8266 restlos aus dem System entfernen](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki/Details-zum-S26) kann, und durch eine selbst entwickelte Platine, bestückt mit ATmega und einem CC1101 Funkmodul auf der Basis von AskSin++ betreiben kann. 
+
 ![Rückansicht HM-LC-Sw1-Pl-DN-R1_S26](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/raw/master/img/PCB_3D_back.jpg "Rückansicht HM-LC-Sw1-Pl-DN-R1_S26")
 
-### Bauteile
+### Die Platine
+Das Platinenlayout wurde in KiCad entwickelt und die zur Fertigung benötigten Gerberdateien stehen ebenfalls bereit.
+Wichtig ist, das eine Platinenstärke von 1,2mm gewählt wird, andernfalls muss der Schlitz auf der Hauptplatine etwas ausgearbeitet werden.
 
-[Bestellliste](https://www.reichelt.de/my/1496083) bei Reichelt.
+### Benötigte Bauteile
 
 Bauteil                  | Bestellnummer   | Anzahl | Kommentar
 ------------------------ | --------------- | ------ | ---------
@@ -19,7 +24,9 @@ U1                       | ATMEGA 328P-AU  |   1    | -
 Stiftleiste für CC1101   | SL 1X20G 2,00   |   1    | optional, hilfreich zum Anschließen des ISP
 Buchsenleiste für CC1101 | MPE 156-1-032   |   1    | optional
 
-Die Stiftleistenverbindung sollte nur zu Debugzwecken eingesetzt werden. Aus Platzgründen muss der CC1101 direkt auf die SMD-Pads der Paltine verlötet werden.
+[Bestellliste](https://www.reichelt.de/my/1496083) bei Reichelt.
+
+Die Stiftleistenverbindung sollte nur zu Debugzwecken eingesetzt werden. Aus Platzgründen muss der CC1101 direkt auf die SMD-Pads der Platine verlötet werden.
 
 Bauteil | Bestellnummer            | Anzahl | Kommentar
 ------- | ------------------------ | ------ | ---------
