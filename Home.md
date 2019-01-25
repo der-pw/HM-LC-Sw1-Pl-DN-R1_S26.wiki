@@ -7,11 +7,12 @@ Umbau des [Sonoff S26 Zwischenstecker](https://www.itead.cc/sonoff-s26-wifi-smar
 Die Idee war es, den Zwischenstecker nativ in die 868MHz Infrastruktur von HM einzubinden.
 Der S26 bot sich an, weil man den [ESP8266 restlos aus dem System entfernen](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki/Details-zum-S26) kann, und durch eine selbst entwickelte Platine, bestückt mit ATmega und einem CC1101 Funkmodul auf der Basis von AskSin++ betreiben kann. 
 
+### Die Platine
+
 ![Rückansicht HM-LC-Sw1-Pl-DN-R1_S26](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/raw/master/img/PCB_3D_back.jpg "Rückansicht HM-LC-Sw1-Pl-DN-R1_S26")
 
-### Die Platine
 Das Platinenlayout wurde in KiCad entwickelt und die zur Fertigung benötigten Gerberdateien stehen ebenfalls bereit.
-Wichtig ist, das eine Platinenstärke von 1,2mm gewählt wird, andernfalls muss der Schlitz auf der Hauptplatine etwas ausgearbeitet werden.
+Wichtig ist, dass eine Platinenstärke von 1,2mm gewählt wird. Einige PCB-Hersteller bieten das nicht an. Andernfalls muss der Schlitz auf der Hauptplatine etwas ausgearbeitet werden.
 
 ### Benötigte Bauteile
 
@@ -43,13 +44,25 @@ Danach die Kondensatoren und den Widerstand auflöten.
 
 Mit einem Multimeter messen ob kein Kurzschluss zwischen VCC und GND besteht (mehrere 10 K Widerstand sind okay).
 
-Den ISP Programmieradapter an die Lötaugen für den CC1101 anschließen. Ein Adapterkabel vom 6-poligen ISP-Adapter auf eine 2 mm-Stiftleiste wird empfohlen und kann ggf. aus Stift- und Buchsenleiste hergestellt werden.
+Den ISP Programmieradapter an die Lötaugen für den CC1101 anschließen. Ein Adapterkabel vom 6-poligen ISP-Adapter (bzw. Arduino UNO) auf eine 2 mm-Stiftleiste wird empfohlen und kann ggf. aus Stift- und Buchsenleiste hergestellt werden.
+Der Arduino UNO und auch (meines Wissens) einige USBasp bieten zwar eine 3.3V Versorgungsspannung an, jedoch laufen die Signalpegel weiter unter 5V, was dem CC1101 schaden kann. Dieser sollte also erst nach dem Setzen der Fuses und Einspielen des Bootloaders aufgelötet werden.
 
 ### Programmierung des ATMEGA
-Ich verwende einen Arduino als ISP, daher beziehen sich die Beispiele darauf.
+Ich verwende einen Arduino UNO als ISP, daher beziehen sich die Beispiele darauf.
+Die Verbinung ergibt sich wie folgt:
+
+Arduino Pins |Bezeichnung Platine
+-------------|-----------
+3.3V         |VCC
+GND          |GND
+D13          |SCK
+D12          |MISO
+D11          |MOSI
+D10          |Reset
+
 
 #### Fuses
-Ext: 0xFF High: 0xD2 Low: 0xE2
+> Ext: 0xFF High: 0xD2 Low: 0xE2
 
 `<Pfad zu> .\avrdude -C ..\etc\avrdude.conf -v -p m328p -P com11 -c stk500v1 -b 19200 -U lfuse:w:0xE2:m -U hfuse:w:0xD2:m -U efuse:w:0xFF:m`
 
