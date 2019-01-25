@@ -7,7 +7,7 @@
  
 Eine Übersicht über die Belegung der einzelnen Anschlüsse.
  
- Bez. PCB | WiFi-Mod  | Funktion    | ATMEGA 
+ Bez. PCB | WiFi-Mod  | Funktion    | ATmega 
 ----------|-----------|-------------|--------
  J1       | V         | 3V3         | 3V3
  J2       | G         | GND         | GND
@@ -16,10 +16,10 @@ Eine Übersicht über die Belegung der einzelnen Anschlüsse.
  J5       | GPIO 13   | Status LED  | GPIO 5
  J10      | RX        | ser. RX     | NC
  
-- Die blaue Status-LED schaltet bei LOW-Signal an J5 ein. Damit sie also nur bei Aktion leuchtet (blinkt) muss das Ausgangssignal am GPIO5 des ATMEGA invertiert werden. Asksinn++ bietet mit `sdev.led().invert(true);` die Möglichkeit, dies per Software zu lösen.
+- Die blaue Status-LED schaltet bei LOW-Signal an J5 ein. Damit sie also nur bei Aktion leuchtet (blinkt) muss das Ausgangssignal am GPIO5 des ATmega invertiert werden. Asksinn++ bietet mit `sdev.led().invert(true);` die Möglichkeit, dies per Software zu lösen.
 Die rote Indikator-LED für ON/OFF schaltet zusammen mit dem Relais.
 
-- Dem Relais an J5 ist ein S8550 Transistor in SMD-Bauweise vorgeschaltet. Der GPIO des ATMEGA wird bei angezogenem Relais mit ca. 5mA belastet
+- Dem Relais an J5 ist ein S8550 Transistor in SMD-Bauweise vorgeschaltet. Der GPIO des ATmega wird bei angezogenem Relais mit ca. 5mA belastet
 
 - Der Button verbindet J4 mit GND. Es ist also möglich, über den internen Pullupwiderstand, den Tastendruck auszuwerten.
 
@@ -31,3 +31,7 @@ Die rote Indikator-LED für ON/OFF schaltet zusammen mit dem Relais.
 
 #### Rückansicht S26 WiFi-Modul 
 ![Ansicht S26 WiFi-Modul Rückseite](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/master/img/S26_wifi_back.jpg "Ansicht S26 WiFi-Modul Rückseite")
+
+### Vergleich
+![Vorderansicht](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/master/img/vergl_f.jpg)
+![Rueckansicht](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/master/img/vergl_b.jpg)
