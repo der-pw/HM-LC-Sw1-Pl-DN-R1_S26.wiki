@@ -7,12 +7,16 @@ Umbau des [Sonoff S26 Zwischenstecker](https://www.itead.cc/sonoff-s26-wifi-smar
 Die Idee war es, den Zwischenstecker nativ in die 868MHz Infrastruktur von HM einzubinden.
 Der S26 bot sich an, weil man den [ESP8266 restlos aus dem System entfernen](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki/Details-zum-S26) kann, und durch eine selbst entwickelte Platine, bestückt mit ATmega und einem CC1101 Funkmodul auf der Basis von AskSin++ betreiben kann. 
 
+***
+
 ### Die Platine
 
 ![Rückansicht HM-LC-Sw1-Pl-DN-R1_S26](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/raw/master/img/PCB_3D_back.jpg "Rückansicht HM-LC-Sw1-Pl-DN-R1_S26")
 
 Das Platinenlayout wurde in KiCad entwickelt und die zur Fertigung benötigten Gerberdateien stehen ebenfalls bereit.
 Wichtig ist, dass eine Platinenstärke von 1,2mm gewählt wird. Einige PCB-Hersteller bieten das nicht an. Andernfalls muss der Schlitz auf der Hauptplatine etwas ausgearbeitet werden.
+
+***
 
 ### Benötigte Bauteile
 
@@ -37,6 +41,8 @@ CC1101  | CC1101 Funkmodul 868 MHz |   1    | z.B. *[eBay](https://www.ebay.de/i
 
 ~8,3 cm Draht als Antenne (auf die mitgelieferte Helixantenne sollte verzichtet werden.
 
+***
+
 ### Bauanleitung
 
 Zuerst den ATmega auflöten, die Markierung (kleiner Punkt) muss zur Beschriftung U1 zeigen.
@@ -48,6 +54,8 @@ Den ISP Programmieradapter an die Lötaugen für den CC1101 anschließen. Ein Ad
 Der Arduino UNO und auch (meines Wissens) einige USBasp bieten zwar eine 3.3V Versorgungsspannung an, jedoch laufen die Signalpegel weiter unter 5V, was dem CC1101 schaden kann. Dieser sollte also erst nach dem Setzen der Fuses und Einspielen des Bootloaders aufgelötet werden.
 
 ![SMD fertig HM-LC-Sw1-Pl-DN-R1_S26](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/master/img/S26_HM_back.jpg "SMD fertig HM-LC-Sw1-Pl-DN-R1_S26")
+
+***
 
 ### Programmierung des ATMEGA
 Ich verwende einen Arduino UNO als ISP, daher beziehen sich die Beispiele darauf.
@@ -65,6 +73,7 @@ D10          |Reset
 
 #### Fuses
 > Ext: 0xFF High: 0xD2 Low: 0xE2
+
 Es wird die BOD deaktiviert und auf internen Oszillator gesetzt.
 _Wichtig!_ nicht die Standard Fuses aus der Arduino IDE setzen, der ATmega erwartet dann einen externen Oszillator und läuft nicht weiter.
 
@@ -82,6 +91,8 @@ Aus Platzgründen auf der Platine konnte ich nicht die Pinbelegungen eines gäng
 
 Nach dem Flashen sollte die serielle Ausgabe schon eine Meldung über die AskSin-Version bringen, und "meckern" dass das CC Modul nicht gefunden wird.
 
+***
+
 ### Zusammenbau
 
 Als nächstes kann das CC1101-Modul "huckepack" aufgelötet werden.
@@ -97,3 +108,7 @@ Mit einem Tropfen Sekundenkleber auf der Platine verklebt, sollte es gegen Verru
 Wichtig ist, dass die Antenne so weit wie möglich von 230V entfernt bleibt.
 
 ![Antennenlage](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/master/img/S26_HM_eingeb_b.jpg)
+
+Nach dem Zusammenbau kann der Anlernvorgang durch langes Drücken der einzigen Taste gestartet werden. Die Anlernprozedur wird durch langsames Blinken der blauen LED angezeigt, der Erfolg durch schnelles Blinken.
+
+[Details zum S26 >>>](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki/Details-zum-S26)
