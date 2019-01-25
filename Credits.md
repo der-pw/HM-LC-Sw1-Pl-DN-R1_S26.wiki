@@ -1,3 +1,3 @@
 Besonderer Dank, geht an [pa-pa](https://github.com/pa-pa/AskSinPP) für die großartige AskSin-Bibliothek, 
-[Jérôme](https://github.com/jp112sdl/Beispiel_AskSinPP) für den schier unendlichen Output, 
+[Jérôme](https://github.com/jp112sdl/Beispiel_AskSinPP) für den schier unendlichen Output, [psi-4ward](https://github.com/psi-4ward) für das Pflegen der Selbstbau-Komponenten Sammlung unter https://asksinpp.de,
 sowie [stan23](https://github.com/stan23), der bewiesen hat, dass man solche Projekt auch sehr klein bauen kann und mit seinem Umbau OBI-Wifi-Stecker zu [HM-LC-Sw1-Pl-DN-R1_OBI](https://github.com/stan23/HM-LC-Sw1-Pl-DN-R1_OBI) den Initalfunken bei mir gezündet hat, und natürlich dafür, dass ich mich seiner Texte bedienen durfte.
