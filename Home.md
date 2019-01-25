@@ -12,7 +12,7 @@ Der S26 bot sich an, weil man den [ESP8266 restlos aus dem System entfernen](htt
 ![Rückansicht HM-LC-Sw1-Pl-DN-R1_S26](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/raw/master/img/PCB_3D_back.jpg "Rückansicht HM-LC-Sw1-Pl-DN-R1_S26")
 
 Das Platinenlayout wurde in KiCad entwickelt und die zur Fertigung benötigten Gerberdateien stehen ebenfalls bereit.
-Wichtig ist, dass eine Platinenstärke von 1,2mm gewählt wird. Einige PCB-Hersteller bieten das nicht an. In diesem Fallmuss der Schlitz auf der Hauptplatine etwas ausgearbeitet werden.
+Wichtig ist, dass eine Platinenstärke von 1,2mm gewählt wird. Einige PCB-Hersteller bieten das nicht an. In diesem Fall muss der Schlitz auf der Hauptplatine etwas ausgearbeitet werden.
 
 ***
 
