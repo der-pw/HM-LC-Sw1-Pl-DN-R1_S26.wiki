@@ -14,5 +14,5 @@
 
 ***
 
-* [Dankeschön!](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki/Credits)
+#### [Dankeschön!](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki/Credits)
 
