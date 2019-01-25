@@ -112,3 +112,6 @@ Wichtig ist, dass die Antenne so weit wie möglich von 230V entfernt bleibt.
 Nach dem Zusammenbau kann der Anlernvorgang durch langes Drücken der einzigen Taste gestartet werden. Die Anlernprozedur wird durch langsames Blinken der blauen LED angezeigt, der Erfolg durch schnelles Blinken.
 
 [Details zum S26 >>>](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki/Details-zum-S26)
+
+***
+_**Der Umbau erfordert Sachverstand im Umgang mit Geräten bei 230V Netzspannung! Bitte sei dir sicher, was du da tust und handele mit ausreichender Vorsicht! Ich übernehme keine Haftung und kümmere mich nicht um hinterbliebene Anverwandte. ;-)**_
