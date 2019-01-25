@@ -14,7 +14,7 @@ Der S26 bot sich an, weil man den [ESP8266 restlos aus dem System entfernen](htt
 ![Rückansicht HM-LC-Sw1-Pl-DN-R1_S26](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/raw/master/img/PCB_3D_back.jpg "Rückansicht HM-LC-Sw1-Pl-DN-R1_S26")
 
 Das Platinenlayout wurde in KiCad entwickelt und die zur Fertigung benötigten Gerberdateien stehen ebenfalls bereit.
-Wichtig ist, dass eine Platinenstärke von 1,2mm gewählt wird. Einige PCB-Hersteller bieten das nicht an. Andernfalls muss der Schlitz auf der Hauptplatine etwas ausgearbeitet werden.
+Wichtig ist, dass eine Platinenstärke von 1,2mm gewählt wird. Einige PCB-Hersteller bieten das nicht an. In diesem Fallmuss der Schlitz auf der Hauptplatine etwas ausgearbeitet werden.
 
 ***
 
@@ -57,7 +57,7 @@ Der Arduino UNO und auch (meines Wissens) einige USBasp bieten zwar eine 3.3V Ve
 
 ***
 
-### Programmierung des ATMEGA
+### Programmierung des ATmega
 Ich verwende einen Arduino UNO als ISP, daher beziehen sich die Beispiele darauf.
 Die Verbinung ergibt sich wie folgt:
 
@@ -104,7 +104,7 @@ Nun muss das überflüssige WLAN-Modul aus dem S26 ausgelötet und die neue Plat
 ![PCB Einbau](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/master/img/S26_HM_eingeb_a.jpg)
 
 Anders als auf dem o.g. Foto habe ich mich zuletzt für eine Antenne aus 8,3cm Kupferlitzedraht entschieden.
-Mit einem Tropfen Sekundenkleber auf der Platine verklebt, sollte es gegen Verrutschen gesichert sein.
+Mit einem Tropfen Sekundenkleber auf der Platine verklebt, sollte sie gegen Verrutschen gesichert sein.
 Wichtig ist, dass die Antenne so weit wie möglich von 230V entfernt bleibt.
 
 ![Antennenlage](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/master/img/S26_HM_eingeb_b.jpg)
