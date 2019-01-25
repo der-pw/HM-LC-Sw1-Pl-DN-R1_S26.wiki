@@ -3,7 +3,7 @@
 * [Benötigte Bauteile](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#ben%C3%B6tigte-bauteile)
 * [Bauanleitung](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#bauanleitung)
 * [Programmierung](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#programmierung-des-atmega)
-# [Zusammenbau](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#zusammenbau)
+* [Zusammenbau](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#zusammenbau)
 
 ***
 
