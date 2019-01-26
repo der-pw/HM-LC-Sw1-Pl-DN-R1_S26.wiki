@@ -49,7 +49,7 @@ Danach die Kondensatoren und den Widerstand auflöten.
 Mit einem Multimeter messen ob kein Kurzschluss zwischen VCC und GND besteht (mehrere 10 K Widerstand sind okay).
 
 Den ISP Programmieradapter an die Lötaugen für den CC1101 anschließen. Ein Adapterkabel vom 6-poligen ISP-Adapter (bzw. Arduino UNO) auf eine 2 mm-Stiftleiste wird empfohlen und kann ggf. aus Stift- und Buchsenleiste hergestellt werden.
-Der Arduino UNO und auch (meines Wissens) einige USBasp bieten zwar eine 3.3V Versorgungsspannung an, jedoch laufen die Signalpegel weiter unter 5V, was dem CC1101 schaden kann. Dieser sollte also erst nach dem Setzen der Fuses und Einspielen des Bootloaders aufgelötet werden.
+Der Arduino UNO und auch (meines Wissens) einige USBasp bieten zwar eine 3.3V Versorgungsspannung an, jedoch laufen die SPI Signalpegel weiter bei 5V, was dem CC1101 schaden kann. Dieser sollte also erst nach dem Setzen der Fuses und Einspielen des Bootloaders aufgelötet werden.
 
 ![SMD fertig HM-LC-Sw1-Pl-DN-R1_S26](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/master/img/S26_HM_back.jpg "SMD fertig HM-LC-Sw1-Pl-DN-R1_S26")
 
