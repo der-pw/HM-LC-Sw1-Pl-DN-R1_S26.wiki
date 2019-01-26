@@ -95,13 +95,13 @@ Nach dem Flashen sollte die serielle Ausgabe schon eine Meldung über die AskSin
 
 Als nächstes kann das CC1101-Modul "huckepack" aufgelötet werden.
 
-![CC1101 Huckepack](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/master/img/S26_HM_front.jpg)
+![CC1101 Huckepack](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/9c65982988575ecf3b0d6329d38d620dff1742fe/img/S26_HM_front.jpg)
 
 Nun muss das überflüssige WLAN-Modul aus dem S26 ausgelötet und die neue Platine eingelötet werden. 
 
 ![PCB Einbau](https://raw.githubusercontent.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/master/img/S26_HM_eingeb_a.jpg)
 
-Anders als auf dem o.g. Foto habe ich mich zuletzt für eine Antenne aus 8,3cm Kupferlitzedraht entschieden.
+Ich habe mich für eine Antenne aus 8,3cm Kupferlitzedraht entschieden.
 Mit einem Tropfen Sekundenkleber auf der Platine verklebt, sollte sie gegen Verrutschen gesichert sein.
 Wichtig ist, dass die Antenne so weit wie möglich von 230V entfernt bleibt.
 
