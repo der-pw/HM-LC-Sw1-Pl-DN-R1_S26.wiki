@@ -41,7 +41,7 @@ CC1101  | CC1101 Funkmodul 868 MHz |   1    | z.B. *[eBay](https://www.ebay.de/i
 
 ***
 
-### Bauanleitung
+## Bauanleitung
 
 Zuerst den ATmega auflöten, die Markierung (kleiner Punkt) muss zur Beschriftung U1 zeigen.
 Danach die Kondensatoren und den Widerstand auflöten.
