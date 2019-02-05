@@ -70,7 +70,7 @@ D10          |Reset
 
 
 #### Fuses
-> Ext: 0xFF High: 0xD2 Low: 0xE2
+> Ext: 0xFF High: 0xD2 Low: 0xE2 [(Fusecalc)](http://www.engbedded.com/fusecalc/)
 
 Es wird die BOD deaktiviert und auf internen Oszillator gesetzt.
 _Wichtig!_ nicht die Standard Fuses aus der Arduino IDE setzen, der ATmega erwartet dann einen externen Oszillator und läuft nicht weiter.
