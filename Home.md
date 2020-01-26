@@ -14,28 +14,29 @@ Der S26 bot sich an, weil man den [ESP8266 restlos aus dem System entfernen](htt
 Das Platinenlayout wurde in KiCad entwickelt und die zur Fertigung benötigten Gerberdateien stehen ebenfalls bereit.
 Wichtig ist, dass eine Platinenstärke von 1,2mm gewählt wird. Einige PCB-Hersteller bieten das nicht an. In diesem Fall muss der Schlitz auf der Hauptplatine etwas ausgearbeitet werden.
 
+In V1.1 wurde der Header für den FTDI geändert. Dieser passt nun 1:1 in die Platine. Es Zwischenkabel ist nicht mehr notwendig.
+Desweiteren wurden die SMD Bauteile von 0603 auf 0805 geändert.
 ***
 
-### Benötigte Bauteile
+### Benötigte Bauteile V1.1
 
 Bauteil                  | Bestellnummer   | Anzahl | Kommentar
 ------------------------ | --------------- | ------ | ---------
-C1                       | X5R-G0603 10/6  |   1    | -
-C2, C3, C4, C5           | X7R-G0603 100N  |   4    | -
-R1                       | RND 0603 1 10K  |   1    | -
+C1                       | X5R-G0805 10/6  |   1    | -
+C2, C3, C4, C5           | X7R-G0805 100N  |   4    | -
+R1                       | RND 00805 1 10K |   1    | -
 U1                       | ATMEGA 328P-AU  |   1    | -
 Stiftleiste für CC1101   | SL 1X20G 2,00   |   1    | optional, hilfreich zum Anschließen des ISP
 Buchsenleiste für CC1101 | MPE 156-1-032   |   1    | optional
 
-[Bestellliste](https://www.reichelt.de/my/1496083) bei Reichelt.
+
 
 Die Stiftleistenverbindung sollte nur zu Debugzwecken eingesetzt werden. Aus Platzgründen muss der CC1101 direkt auf die SMD-Pads der Platine verlötet werden.
 
 Bauteil | Bestellnummer            | Anzahl | Kommentar
 ------- | ------------------------ | ------ | ---------
-CC1101  | CC1101 Funkmodul 868 MHz |   1    | z.B. *[eBay](https://www.ebay.de/itm/163171439732)
+CC1101  | CC1101 Funkmodul 868 MHz |   1    | 
 
-**Ich habe mit diesem Händler bereits mehrmalig gute Erfahrungen gemacht.*
 
 ~8,3 cm Draht als Antenne (auf die mitgelieferte Helixantenne sollte verzichtet werden.
 
