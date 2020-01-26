@@ -14,7 +14,7 @@ Der S26 bot sich an, weil man den [ESP8266 restlos aus dem System entfernen](htt
 Das Platinenlayout wurde in KiCad entwickelt und die zur Fertigung benötigten Gerberdateien stehen ebenfalls bereit.
 Wichtig ist, dass eine Platinenstärke von 1,2mm gewählt wird. Einige PCB-Hersteller bieten das nicht an. In diesem Fall muss der Schlitz auf der Hauptplatine etwas ausgearbeitet werden.
 
-In V1.1 wurde der Header für den FTDI geändert. Dieser passt nun 1:1 in die Platine. Es Zwischenkabel ist nicht mehr notwendig.
+In V1.1 wurde der Header für den FTDI geändert. Dieser passt nun 1:1 in die Platine. Ein Zwischenkabel ist nicht mehr notwendig.
 Desweiteren wurden die SMD Bauteile von 0603 auf 0805 geändert.
 ***
 
