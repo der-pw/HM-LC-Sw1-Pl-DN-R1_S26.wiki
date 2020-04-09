@@ -22,7 +22,7 @@ Desweiteren wurden die SMD Bauteile von 0603 auf 0805 geändert.
 
 Bauteil                  | Bestellnummer   | Anzahl | Kommentar
 ------------------------ | --------------- | ------ | ---------
-C1                       | X5R-G0805 10/6  |   1    | -
+C1                       | X5R-G0805 10/16  |   1    | -
 C2, C3, C4, C5           | X7R-G0805 100N  |   4    | -
 R1                       | RND 00805 1 10K |   1    | -
 U1                       | ATMEGA 328P-AU  |   1    | -
