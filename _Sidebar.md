@@ -1,6 +1,6 @@
 [Startseite](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki)
 * [Die Platine](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#die-platine)
-* [Benötigte Bauteile](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#ben%C3%B6tigte-bauteile)
+* [Benötigte Bauteile](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#benötigte-bauteile-v11)
 * [Bauanleitung](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#bauanleitung)
 * [Programmierung](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#programmierung-des-atmega)
 * [Zusammenbau](https://github.com/der-pw/HM-LC-Sw1-Pl-DN-R1_S26/wiki#zusammenbau)
